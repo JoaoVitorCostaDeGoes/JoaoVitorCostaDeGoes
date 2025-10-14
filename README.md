@@ -4,7 +4,6 @@
 - 🌱 Atualmente, estou me aprofundando em Laravel e estudando Cloud com AWS, buscando evoluir e aprender novas tecnologias.
 - ⚡ Tenho paixão por desafios e acredito que a evolução vem de nunca ficar parado.
 
-##
 
 ## Linguagens que mais utilizo :
 <div style="display: inline_block"><br>
@@ -17,12 +16,6 @@
   <img align="center" alt="JQUERY" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-plain-wordmark.svg">
 </div>
   
-##
-
-<img align="left" alt="JoaoVitorCostaDeGoes GitHub Status" src="https://github-readme-stats-green-seven-35.vercel.app/api?username=JoaoVitorCostaDeGoes&show_icons=true&hide_border=true" />
-
-##
-
 ## Minhas Redes
  
 <div> 
